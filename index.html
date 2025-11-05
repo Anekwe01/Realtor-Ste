@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realtor_X.com</title>
+
+  <link rel="stylesheet" href="css/home.css">
+
+  <!--ICONSCOUT CDN-->
+  <link href="https://cdn.iconscout.com/icon/free/css/iconscout.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v2.1.6/css/unicons.css">
+
+  <!--GOOGLE FONTS (MONTSERRAT)-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300,500,700;1,300&display=swap" rel="stylesheet">
+
+  <!--SWIPER JS-->
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+</head>
+<body>
+  <nav>
+    <div class="container nav__container">
+      <a href="index.html"><h4>Realtor_X</h4></a>
+      <ul class="nav__menu">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+      <button id="open-menu-btn"><i class="uil uil-bars"></i></button>
+      <button id="close-menu-btn"><i class="uil uil-multiply"></i></button>
+    </div>
+  </nav>
+  <!--========================== END OF NAVBAR ============================-->
+
+
+
+
+  <header>
+    <div class="container header__container">
+
+        <img src="image/housing/house1.jpg">
+        <div class="text__overlay">
+          <h1>Hey, Let's Find You a Place to Call Home</h1>
+          <p>
+            Apartment hunting shouldn't be a headache. We've got real listings, honest pricing, and a team that actually helps.
+            Whether you need a cozy studio or a spacious two-bedroom, we'll help you find a place that fits your life—and your budget 
+          </p>
+          <button class="get-started-btn" id="getStartedBtn">Get Started</button>
+        </div>
+        
+
+    <!-- Modal -->
+<div class="modal" id="signupModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <button class="close-btn" id="closeBtn">&times;</button>
+            <h2>Create Your Account</h2>
+            <p>Join Realtor_X and start your property search today</p>
+        </div>
+        <div class="form-container">
+            <div class="success-message" id="successMessage">
+                Registration successful! Welcome to Realtor_X.
+            </div>
+            <div class="error-message" id="errorMessage"></div>
+
+        <form id="signupForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name <span class="required">*</span></label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name <span class="required">*</span></label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password <span class="required">*</span></label>
+                <input type="password" id="password" name="password" required minlength="8">
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password <span class="required">*</span></label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="dob">Date of Birth <span class="required">*</span></label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
+                <div class="form-group">
+                    <label for="occupation">Occupation</label>
+                    <input type="text" id="occupation" name="occupation">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Current Address</label>
+                <textarea id="address" name="address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="propertyType">Looking For <span class="required">*</span></label>
+                <select id="propertyType" name="propertyType" required>
+                    <option value="">Select property type</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="house">House</option>
+                    <option value="condo">Condo</option>
+                    <option value="studio">Studio</option>
+                    <option value="commercial">Commercial</option>
+                </select>
+            </div>
+
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                    <span>I want to receive newsletters, property updates, and promotional emails from Realtor_X. I can opt out anytime.</span>
+                </label>
+            </div>
+
+            <div class="checkbox-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <span>I agree to the <a href="terms&conditions.html" target="_blank">Terms of Service</a> and <a href="privacy-policy.html" target="_blank">Privacy Policy</a> <span class="required">*</span></span>
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">Create Account</button>
+
+            <div class="login-link">
+                Already have an account? <a href="#">Log in</a>
+            </div>
+        </form>
+        </div>
+    </div>
+</div>
+
+    </div>
+  </header>
+  <!--======================= END OF HEADER ==============================-->
+
+
+
+
+  
+  <section class="categories">
+    <div class="container categories__container">
+      <div class="categories__left">
+        <h1>Categories</h1>
+        <p>
+          The right apartment starts with understanding how much space works for your lifestyle. Whether you're looking for something compact and efficient or need room for your family to grow, choosing the right layout makes all the difference. Here's what we offer.
+        </p>
+      </div>
+
+
+      <div class="categories__right">
+        <article class="category">
+          <img src="image/housing/studio-pic.jpg" alt="">
+          <h5>Studios</h5>
+          <p>Perfect for solo living. An open room combines your bedroom, living area, and kitchen, plus a separate bathroom. Ideal for minimalists/city dwellers.</p>
+        </article>
+
+        <article class="category">
+          <img src="image/housing/1bedroon-pic.jpg" alt="">
+          <h5>1 Bedroom</h5>
+          <p>A step up with a dedicated bedroom and separate living space. Great for individuals or couples who want a bit more room to breathe.</p>
+        </article>
+
+        <article class="category">
+          <img src="image/housing/2bedroom-pic.jpg" alt="">
+          <h5>2 Bedroom</h5>
+          <p>Extra space for a home office, guest room, or roommate. Perfect for small families, remote workers, or anyone who needs flexibility.</p>
+        </article>
+
+        <article class="category">
+          <img src="image/housing/3bedroom.jpg" alt="">
+          <h5>3 Bedroom</h5>
+          <p> Room for the whole family. Multiple bedrooms mean everyone gets their own space, plus room for entertaining</p>
+        </article>
+
+        <article class="category">
+          <img src="image/housing/lofts.jpg" alt="">
+          <h5>Lofts</h5>
+          <p>Open, airy layouts with high ceilings and industrial charm. For those who love creative, modern living with character.</p>
+        </article>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!--======================= END OF CATEGORIES ==============================-->
+
+
+
+
+
+  <section class="courses">
+    <h2>Our Popular Picks</h2>
+    <div class="container courses__container">
+      <video class="hover-video" muted loop>
+        <source src="image/housing/house-view.mp4" type="video/mp4">
+      </video>
+      </article>
+
+      <article class="course">
+        <video class="hover-video" muted loop>
+        <source class="second-video" src="image/housing/studio.mp4" type="video/mp4">
+      </video>
+      </article>
+
+      <article class="course">
+        <video class="hover-video" muted loop>
+        <source src="image/housing/2bedroom.mp4" type="video/mp4">
+      </video>
+      </article>
+    </div>
+  </section>
+  <!--======================= END OF HOUSE VIDEOS ==============================-->
+
+
+
+
+
+
+
+  <section class="faqs">
+    <h2>Frequenty Asked Questions</h2>
+    <div class="container faqs__container">
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4> How do I know if the neighborhood is actually safe?</h4>
+          <p>Visit at different times - weekday morning, evening, and weekend night. Talk to people in the area. Check local crime maps online. Trust your gut feeling when you walk around.</p>
+        </div>
+      </article>
+
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4>Can I negotiate rent, or will that make me look bad?</h4>
+          <p>You can always ask, especially if you have good credit, stable income, or are willing to sign a longer lease. Worst they can say is no. Markets vary - it's more common in slower rental seasons.</p>
+        </div>
+      </article>
+
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4>Is it normal to feel like the apartment is too small after seeing it in person?</h4>
+          <p>Absolutely. Photos use wide-angle lenses and clever staging. Bring measuring tape and visualize your actual furniture. A 400 sq ft apartment sounds reasonable until you see it.</p>
+        </div>
+      </article>
+
+
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4>How can I tell if the building has pest problems without asking directly?</h4>
+          <p>Look for small holes in walls, check corners and under the sink, look for droppings or strange smells. If you see bait traps, there's likely an active problem. Don't be shy - ask neighbors in the building.</p>
+        </div>
+      </article>
+
+
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4>The rent is suspiciously cheap compared to other apartments in the area. What's the catch?</h4>
+          <p>Red flags include: bad landlord, building violations, pest issues, noisy location, or it's a scam. If it seems too good to be true, investigate thoroughly before putting any money down. Overall trust your gut and don't miss out on a great opportunity</p>
+        </div>
+      </article>
+
+
+      <article class="faq">
+        <div class="faq__icon"><i class="uil uil-plus"></i></div>
+        <div class="question__answer">
+          <h4>What fees are normal vs. which ones are the landlord trying to squeeze extra money from me?</h4>
+          <p>Normal: application fee (around $50-75), security deposit (usually 1 month's rent), first month's rent. Red flags: "cleaning fees," "administrative fees" over $100, or being asked to pay several months upfront if your credit is decent.</p>
+        </div>
+      </article>
+      
+    </div>
+  </section>
+  <!--======================= END OF FAQ ==============================-->
+
+
+
+
+  <section class="container testimonials_Container swiper mySwiper">
+    <h2>Client's Review</h2>
+    <div class="swiper-wrapper">
+      <article class="testimonial swiper-slide">
+        <div class="avatar">
+          <img src="image/single-mom.jpg">
+        </div>
+        <div class="testimonial__info">
+          <h5>Sarah Mitchell</h5>
+          <small>Single mother, Teacher</small>
+          <div class="testimonial__body">
+            <p>
+              "Being a single mom on a teacher's salary, I was worried I'd never find something decent that I could actually afford. Realtor_X was a lifesaver! The agent really listened when I explained I needed to be close to my kids' school and my work. No judgment, no pressure - just genuine help. We found a perfect 3-bedroom in a safe neighborhood with a great school district. My kids have a backyard to play in now, and I'm not stretching every paycheck anymore. Can't thank them enough for making this process so much less stressful than I thought it would be!"
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial swiper-slide">
+        <div class="avatar">
+          <img src="image/web-guy.jpg">
+        </div>
+        <div class="testimonial__info">
+          <h5>Jake Peterson</h5>
+          <small>Web Developer</small>
+          <div class="testimonial__body">
+            <p>
+              "Dude, I had no idea what I was doing. First time renting on my own, fresh out of college, and honestly kind of clueless about the whole process. Realtor_X made it super easy though. The website was straightforward, no sketchy listings, and everything was legit. Found a cool studio downtown that's perfect for me - close to work, decent internet for gaming, and the rent doesn't destroy my budget. The whole thing took like two weeks. Way better experience than I expected. Definitely telling my friends about this!"
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial swiper-slide">
+        <div class="avatar">
+          <img src="image/sweet-couple.jpg">
+        </div>
+        <div class="testimonial__info">
+          <h5>Robert and Linda Chen</h5>
+          <small>Newlywed couple, accountant and nurse</small>
+          <div class="testimonial__body">
+            <p>
+              "My wife and I just got married and wanted to find our first place together. We had a pretty specific wishlist - two bedrooms, pet-friendly for our dog, and something that felt like 'us.' Realtor_X showed us several options that actually matched what we asked for, which was refreshing. Our agent was professional and never made us feel rushed. We found a great apartment with a small patio where our dog can hang out. Only small complaint is that some of the communication took a bit longer than expected, but overall we're really happy with how everything worked out!"
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial swiper-slide">
+        <div class="avatar">
+          <img src="image/italian-chef.jpg">
+        </div>
+        <div class="testimonial__info">
+          <h5>Marco Ross</h5>
+          <small> Italian expatriate, chef relocating for work</small>
+          <div class="testimonial__body">
+            <p>
+              "I moved here from Milan for a job opportunity at a restaurant, and finding an apartment in a new country was intimidating. Realtor_X made the entire process so smooth. They understood that I needed something quickly and close to where I work - the downtown area can be crazy with traffic! The agent was patient with my questions and even helped me understand some of the local rental terms I wasn't familiar with. Found a beautiful one-bedroom loft with a modern kitchen, which is important for me as a chef. Molto bene! I felt welcome and well taken care of throughout everything."
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial swiper-slide">
+        <div class="avatar">
+          <img src="image/divorced-lady.jpg">
+        </div>
+        <div class="testimonial__info">
+          <h5>Amanda Brooks</h5>
+          <small>Marketing manager, fresh start</small>
+          <div class="testimonial__body">
+            <p>
+              "After my divorce, I needed to find my own place and honestly, I was feeling pretty overwhelmed by everything. Realtor_X was exactly what I needed - professional, respectful, and they didn't waste my time. I wanted somewhere that felt safe and comfortable, a place where I could really start fresh. The agent understood without me having to explain my whole life story, which I appreciated. Found a lovely two-bedroom condo in a quiet area with great neighbors. It's been three months now and I finally feel like I'm home again. Thank you for helping me through this transition with such care and professionalism."
+            </p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="swiper-pagination"></div>
+  </section>
+  <!--======================= END OF TESTIMONIALS ==============================-->
+
+
+
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__1">
+        <a href="index.html" class="footer__logo"><h4>Realtor_X</h4></a>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi, reprehenderit. 
+        </p>
+      </div>
+
+      <div class="footer__2">
+        <h4>Permalinks</h4>
+        <ul class="permalinks">
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.htm">CONTACT</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__3">
+        <h4>Privacy</h4>
+        <ul class="privacy">
+          <li><a href="privacy-policy.html" target="_blank">Privacy Policy</a></li>
+          <li><a href="terms&conditions.html" target="_blank">Terms and conditions</a></li>
+          <li><a href="refund-policy.html" target="_blank">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__4">
+        <h4>Contact Us</h4>
+        <div>
+          <p>+997***********</p>
+          <p>hmatt6367@gmail.com</p>
+        </div>
+
+          <ul class="footer__socials">
+          <li>
+            <a href="https://facebook.com" target="_blank"><i class="uil uil-facebook-f"></i></a>
+          </li>
+          <li>
+            <a href="https://instagram.com" target="_blank"><i class="uil uil-instagram-alt"></i></a>
+          </li>
+          <li>
+            <a href="https://twitter.com" target="_blank"><i class="uil uil-twitter"></i></a>
+          </li>
+          <li>
+            <a href="https://linkedin.com" target="_blank"><i class="uil uil-linkedin-alt"></i></a>
+          </li>
+        </ul>
+      </div> 
+    </div>
+    <div class="footer__copyright">
+        <small>Copyright &copy; Realtor_X</small>
+      </div>
+  </footer>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <script src="main.js"></script>
+
+  <script>
+    
+  </script>
+</body>
+</html>
